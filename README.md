@@ -1,5 +1,8 @@
 # harness-extensions
 
+![Harness Extensions · Project House](assets/project-house-hero.svg)
+
+
 Three independent Python CLIs that close the top gaps identified in a
 [September 2026 survey of coding-agent-harness trends](https://github.com/benclawbot/harness-extensions/blob/master/harness-extensions/PLAN.md):
 **kernel-level sandbox** for shell execution, an **`AGENTS.md` loader**
