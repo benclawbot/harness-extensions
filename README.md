@@ -1,6 +1,6 @@
 # harness-extensions
 
-![Harness Extensions · Project House](assets/project-house-hero.webp)
+![Harness Extensions · Project House](assets/project-house-ai-cover.webp)
 
 
 Three independent Python CLIs that close the top gaps identified in a
